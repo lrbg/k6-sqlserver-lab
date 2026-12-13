@@ -23,13 +23,13 @@ Paso a paso del pipeline y division de la arquitectura por capas:
 ## Ultimo reporte
 
 <!-- LATEST_REPORT_START -->
-**Ultima corrida:** 2026-12-12 06:40 UTC - Veredicto `PASS`  
-Reporte completo: [`reports/report-2026-12-12_0640.md`](reports/report-2026-12-12_0640.md)
+**Ultima corrida:** 2026-12-13 05:19 UTC - Veredicto `WARN`  
+Reporte completo: [`reports/report-2026-12-13_0519.md`](reports/report-2026-12-13_0519.md)
 
 | Escenario | Queries | Error % | p95 (ms) | q/s |
 | --- | --- | --- | --- | --- |
-| load | 38415 | 0% | 128 | 638.74 |
-| smoke | 16430 | 0% | 25 | 547.24 |
+| load | 20585 | 0% | 247 | 341.97 |
+| smoke | 9430 | 0% | 49 | 314.14 |
 <!-- LATEST_REPORT_END -->
 
 ---
